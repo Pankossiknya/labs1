@@ -11,3 +11,8 @@ void bubbleSort(int arr[], int n) {
     }
 }
 // второй комментарий
+int main() {
+    int a[] = {4, 2;
+    bubbleSort(a, 3);
+    return 0;
+}
