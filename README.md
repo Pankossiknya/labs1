@@ -33,7 +33,6 @@
 8. **Сравнение веток (`git diff mybranch master`) и отправка обеих веток на GitHub:**
 ![Сравнение веток и отправка на сервер] <img width="908" height="1113" alt="image" src="https://github.com/user-attachments/assets/7279d3ec-9b3d-451a-b7d7-4727cfa6feca" />
 
-## Часть 3. Сравнение изменений и отмена правок (Оценка 4)
 
 9. **Добавление функции `main()` в `sort.c`, проверка разницы в рабочей области (`git diff`) и в индексе (`git diff --staged`):**
 ![Проверка diff и diff --staged] <img width="820" height="1125" alt="image" src="https://github.com/user-attachments/assets/afb65a7f-9806-48ba-89c8-8efe10da4669" />
@@ -49,5 +48,16 @@
 
 12. **Откат несохранённых изменений в рабочей директории (`git restore sort.c`) и отправка ветки:**
 ![Откат изменений через git restore] <img width="1038" height="1045" alt="image" src="https://github.com/user-attachments/assets/b86b040c-23f6-42a7-9cec-1eb22dbbf75c" />
+
+13. **Создание файла `greeting.txt`, ответвление `feature/uppercase` и изменение текста на верхний регистр:**
+![Создание feature/uppercase]<img width="1162" height="751" alt="image" src="https://github.com/user-attachments/assets/fd44e783-5928-47df-a38a-7007c07646c5" />
+
+
+14. **Сравнение веток, выполнение Fast-Forward слияния (`git merge feature/uppercase`) и проверка содержимого файла:**
+![Fast-forward слияние](images/img14.png)<img width="1136" height="1123" alt="image" src="https://github.com/user-attachments/assets/3c18853d-9638-4583-9afc-17abb16b4a77" />
+
+
+15. **Удаление ветки `feature/uppercase`, финальное слияние `mybranch` в `master`, итоговый граф веток и отправка на GitHub:**
+![Финальное слияние и граф коммитов] <img width="1692" height="1073" alt="image" src="https://github.com/user-attachments/assets/393b41a8-4199-4e92-b7ac-a6262d5a10ed" />
 
 
