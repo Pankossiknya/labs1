@@ -1,7 +1,7 @@
 ## Часть 1. Базовая работа с репозиторием
 
 1. **Инициализация репозитория, проверка текущей ветки (`git status`) и первого коммита (`git log`):**
-![Инициализация и первый коммит](images/img1.png)<img width="908" height="714" alt="image" src="https://github.com/user-attachments/assets/8b3e62bb-2a3c-468c-8b52-82ddbdd4a7e0" />
+![Инициализация и первый коммит]<img width="908" height="714" alt="image" src="https://github.com/user-attachments/assets/8b3e62bb-2a3c-468c-8b52-82ddbdd4a7e0" />
 
 
 2. **Создание файла `sort.c`, проверка статуса до и после индексации (`git add`), первый коммит функции сортировки:**
